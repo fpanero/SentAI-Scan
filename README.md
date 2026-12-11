@@ -86,7 +86,7 @@ SentAI-Scan/
 ## Instalación local
 
 ```bash
-git clone https://github.com/fran2003pan-star/SentAI-Scan
+git clone https://github.com/fpanero/SentAI-Scan.git
 cd SentAI-Scan
 
 python -m venv tfg_env
